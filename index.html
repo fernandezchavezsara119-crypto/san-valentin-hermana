@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Regalo Especial</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz San Valentín Hermana</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="corazones-container"></div>
+
+    <div class="contenedor-regalo">
+        <h1>Para mi Hermana Mayor 💖</h1>
+        <p>Gracias por ser mi guía y mi mejor amiga.</p>
+
+        <audio id="miMusica" src="musica.mp3"></audio>
+
+        <div class="galeria">
+            <img src="foto1.jpg" alt="Foto 1">
+            <img src="foto2.jpg" alt="Foto 2">
+            <img src="foto3.jpg" alt="Foto 3">
+            <img src="foto4.jpg" alt="Foto 4">
+            <img src="foto5.jpg" alt="Foto 5">
+        </div>
+
+        <button id="botonMagico" onclick="activarSorpresa()">¡Haz clic aquí, hermana!</button>
+        
+        <div id="mensajeFinal" class="oculto">
+            <h2>✨ Eres la mejor hermana del mundo ✨</h2>
+            <p class="frase-especial">
+                "En el jardín de la vida, una hermana es la flor más hermosa y el apoyo más fuerte. Gracias por estar siempre para mí."
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function activarSorpresa() {
+            // Reproducir música
+            const cancion = document.getElementById('miMusica');
+            cancion.play();
+
+            // Mostrar mensaje y frase
+            document.getElementById('mensajeFinal').classList.remove('oculto');
+
+            // Cambiar botón
+            const boton = document.getElementById('botonMagico');
+            boton.innerText = "🎶 Disfruta tu día 🎶";
+            boton.style.backgroundColor = "#9c27b0";
+            
+            // Lluvia de corazones
+            generarCorazones();
+        }
+
+        function generarCorazones() {
+            const contenedor = document.getElementById('corazones-container');
+            for (let i = 0; i < 40; i++) {
+                const corazon = document.createElement('div');
+                corazon.classList.add('corazon');
+                corazon.style.left = Math.random() * 100 + 'vw';
+                corazon.style.animationDelay = Math.random() * 3 + 's';
+                corazon.style.animationDuration = Math.random() * 3 + 4 + 's';
+                contenedor.appendChild(corazon);
+            }
+        }
+    </script>
+</body>
+</html>
+</body>
+</html>
